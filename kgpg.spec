@@ -63,7 +63,7 @@ KGpg is a simple interface for GnuPG, a powerful encryption utility.
 %{_bindir}/*
 %{_datadir}/icons/*/*/*/*.*
 %{_datadir}/metainfo/*.appdata.xml
-%{_sysconfdir}/xdg/autostart/org.kde.kgpg.desktop
+%{_sysconfdir}/xdg/autostart/kgpg.autostart.desktop
 %{_datadir}/applications/org.kde.kgpg.desktop
 %{_datadir}/config.kcfg/kgpg.kcfg
 %{_datadir}/dbus-1/interfaces/org.kde.kgpg.Key.xml
